@@ -1,0 +1,52 @@
+{
+  "groups": [
+    {
+      "name": "docs",
+      "type": "com.mcp.assignment.config.DocsConfig",
+      "sourceType": "com.mcp.assignment.config.DocsConfig"
+    },
+    {
+      "name": "github",
+      "type": "com.mcp.assignment.config.GitHubConfig",
+      "sourceType": "com.mcp.assignment.config.GitHubConfig"
+    },
+    {
+      "name": "github.api",
+      "type": "com.mcp.assignment.config.GitHubConfig$Api",
+      "sourceType": "com.mcp.assignment.config.GitHubConfig"
+    },
+    {
+      "name": "github.repo",
+      "type": "com.mcp.assignment.config.GitHubConfig$Repo",
+      "sourceType": "com.mcp.assignment.config.GitHubConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "docs.path",
+      "type": "java.lang.String",
+      "sourceType": "com.mcp.assignment.config.DocsConfig"
+    },
+    {
+      "name": "github.api.base-url",
+      "type": "java.lang.String",
+      "sourceType": "com.mcp.assignment.config.GitHubConfig$Api"
+    },
+    {
+      "name": "github.repo.name",
+      "type": "java.lang.String",
+      "sourceType": "com.mcp.assignment.config.GitHubConfig$Repo"
+    },
+    {
+      "name": "github.repo.owner",
+      "type": "java.lang.String",
+      "sourceType": "com.mcp.assignment.config.GitHubConfig$Repo"
+    },
+    {
+      "name": "github.token",
+      "type": "java.lang.String",
+      "sourceType": "com.mcp.assignment.config.GitHubConfig"
+    }
+  ],
+  "hints": []
+}
